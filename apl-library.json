@@ -1,20 +1,20 @@
 {
-  "name": "torchfcpe",
-  "package": "torchfcpe",
-  "version": "1.0.0",
-  "title": "مكتبة torchfcpe — مكتبة torchfcpe للغة APL للغة APL",
-  "description": "مكتبة torchfcpe للغة APL. كلمات عربية للغة APL تلف حزمة torchfcpe.",
-  "entry": "torchfcpe_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "torchfcpe"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "torchfcpe"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-torchfcpe"
+ "name": "torchfcpe",
+ "package": "torchfcpe",
+ "version": "1.0.0",
+ "title": "مكتبة torchfcpe للغة APL",
+ "description": "مكتبة torchfcpe للغة APL. كلمات عربية للغة APL تلف حزمة torchfcpe.",
+ "entry": "torchfcpe_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "torchfcpe"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "torchfcpe"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-torchfcpe"
 }
