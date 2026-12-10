@@ -3,7 +3,7 @@
  "package": "torchfcpe",
  "version": "1.0.0",
  "title": "مكتبة torchfcpe للغة APL",
- "description": "مكتبة torchfcpe للغة APL. كلمات عربية للغة APL تلف حزمة torchfcpe.",
+ "description": "تقدير حدّة الصوت السريع بأسماء عربية: النموذج والاستخراج.",
  "entry": "torchfcpe_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
