@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة torchfcpe للغة APL
 
 مكتبة torchfcpe للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `torchfcpe`.
